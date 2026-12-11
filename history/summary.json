@@ -11,13 +11,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 382,
-    "timeDay": 361,
-    "timeWeek": 387,
+    "timeDay": 422,
+    "timeWeek": 380,
     "timeMonth": 333,
     "timeYear": 384,
-    "dailyMinutesDown": {
-      "2025-12-11": 42
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Admin",
@@ -30,14 +28,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 429,
-    "timeDay": 504,
-    "timeWeek": 488,
-    "timeMonth": 486,
-    "timeYear": 446,
-    "dailyMinutesDown": {
-      "2025-12-11": 43
-    }
+    "time": 430,
+    "timeDay": 502,
+    "timeWeek": 464,
+    "timeMonth": 484,
+    "timeYear": 447,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Robot service",
@@ -51,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 413,
-    "timeDay": 388,
-    "timeWeek": 413,
-    "timeMonth": 385,
+    "timeDay": 482,
+    "timeWeek": 434,
+    "timeMonth": 384,
     "timeYear": 411,
     "dailyMinutesDown": {
       "2026-06-06": 74
@@ -71,10 +67,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 327,
-    "timeDay": 386,
-    "timeWeek": 917,
-    "timeMonth": 535,
-    "timeYear": 392,
+    "timeDay": 458,
+    "timeWeek": 999,
+    "timeMonth": 536,
+    "timeYear": 393,
     "dailyMinutesDown": {
       "2026-03-28": 26
     }
